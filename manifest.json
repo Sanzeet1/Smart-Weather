@@ -1,0 +1,7 @@
+{
+  "name": "Weather Pro",
+  "short_name": "Weather",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#667eea"
+}

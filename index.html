@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Ultimate Weather App</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <!-- Leaflet Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  </head>
+
+  <body>
+    <div class="app">
+      <h1>🌦 Smart Weather System</h1>
+
+      <input id="cityInput" placeholder="Enter city" />
+      <button onclick="getWeather()">Search</button>
+
+      <div id="history"></div>
+
+      <div id="weatherBox"></div>
+
+      <canvas id="hourlyChart"></canvas>
+
+      <div id="map"></div>
+
+      <!-- AI Chatbot -->
+      <div class="chatbot">
+        <h3>AI Weather Assistant</h3>
+        <input id="chatInput" placeholder="Ask weather tips..." />
+        <button onclick="chatBot()">Ask</button>
+        <p id="chatResponse"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: Segoe UI;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.app {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+input {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #ff7eb3;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #ff7eb3;
+}
+
+/* 3D Card */
+#weatherBox {
+  margin: 20px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Map */
+#map {
+  height: 300px;
+  margin-top: 20px;
+  border-radius: 20px;
+}
+
+/* Chatbot */
+.chatbot {
+  margin-top: 20px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+}
+
+/* Search History */
+#history button {
+  margin: 5px;
+  background: #00d2ff;
+}
